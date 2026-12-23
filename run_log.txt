@@ -1,0 +1,18 @@
+Max sum_gamerounds: 49854 (userid 6390605, gate_30)
+Removing 1 extreme outlier(s) (>10x the 99.9th percentile) from the guardrail only
+=== 1. Sample Ratio Mismatch (SRM) Check ===
+gate_30: 44700 (49.56%) | gate_40: 45489 (50.44%)
+Chi2: 6.9024, p-value: 0.0086
+
+=== 2. Retention & Hypothesis Tests (gate_40 minus gate_30) ===
+retention_1: gate_30=44.8188%, gate_40=44.2283%, diff=-0.5905%, 95% CI=[-1.2379%, +0.0545%], z=-1.784, p=0.0744
+retention_7: gate_30=19.0201%, gate_40=18.2000%, diff=-0.8201%, 95% CI=[-1.3457%, -0.3413%], z=-3.164, p=0.0016
+
+=== 3. Guardrail Metric: sum_gamerounds ===
+gate_30 mean=51.34 (median=17.0)
+gate_40 mean=51.30 (median=16.0)
+Mean diff: -0.04, 95% CI=[-1.36, +1.31]
+Mann-Whitney U p-value: 0.0509 (U=1024285761.5)
+Saved chart to retention_by_version.png
+
+Saved all numbers to results.json - copy them into the README memo.
