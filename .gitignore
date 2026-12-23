@@ -1,0 +1,9 @@
+# Dataset (download from Kaggle, not committed)
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
