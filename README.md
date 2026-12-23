@@ -59,6 +59,7 @@ Cookie Cats is a mobile puzzle game. At certain levels, players reach a **gate**
 
 ```
 cookie-cats-ab-test/
+├── .gitignore                  # Keeps the dataset out of the repo
 ├── ab_test_cookie_cats.py      # Full analysis: checks, SRM, tests, guardrail, chart
 ├── requirements.txt            # Python dependencies
 ├── results.json                # Every number from the run
